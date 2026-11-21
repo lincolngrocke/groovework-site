@@ -1,4 +1,4 @@
-/* Groovework marketing site, Stage A.
+/* Groovework marketing site.
    Colours come from the app's run sheet (kaiser-ridge-task-tracker.html, the --rsn-* set):
    the darker green that stays readable outdoors, the run sheet blue and the green-to-blue
    line. Fonts are the iPhone system font, the same as the app. Nothing loads from outside. */
@@ -70,13 +70,6 @@ p { margin: 0 0 1em; }
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
-}
-
-/* Stage B form fields (switched off in Stage A; styled ready for later) */
-label { display: block; font-weight: 700; margin-bottom: 6px; }
-input[type="email"], input[type="text"] {
-  width: 100%; min-height: 48px; padding: 10px 14px; font: inherit;
-  color: var(--text); background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px;
 }
 
 .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
@@ -191,19 +184,6 @@ section + section { border-top: 1px solid var(--line); }
 .story p { font-size: 1.05rem; }
 .signoff { font-weight: 700; margin-top: 1.4em; }
 
-/* Waitlist note */
-.waitlist-box {
-  background: var(--card); border: 1px solid var(--line); border-radius: 20px;
-  padding: 30px 22px 28px; box-shadow: var(--shadow);
-  position: relative; overflow: hidden;
-}
-.waitlist-box::before {
-  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px;
-  background: linear-gradient(90deg, var(--green), var(--blue));
-}
-.waitlist-box h2 { margin-top: 0; }
-.waitlist-box p:last-child { margin-bottom: 0; }
-
 /* FAQ */
 .faq { margin-top: 20px; border-top: 1px solid var(--line); }
 .faq details { border-bottom: 1px solid var(--line); }
@@ -234,6 +214,6 @@ section + section { border-top: 1px solid var(--line); }
 .site-footer nav a { display: inline-block; padding: 6px 0; }
 .soon { font-size: 0.85em; color: var(--sub); }
 
-/* Simple inner pages (contact, privacy, terms, thanks) */
+/* Simple inner pages (contact, privacy, terms) */
 .page { padding: 48px 0 64px; min-height: 50vh; }
 .page h1 { font-size: clamp(1.9rem, 6vw, 2.6rem); }

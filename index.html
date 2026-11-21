@@ -12,12 +12,11 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <!--
-  Groovework marketing site, STAGE A (21 Nov 2026), built from Mitch's handover.
-  - Copy comes only from that handover. Do not add prices, quotes, numbers or launch dates.
+  Groovework marketing site (21 Nov 2026), built from Mitch's handover.
+  - Copy comes only from approved briefs. Do not add prices, quotes, numbers or launch dates.
   - No analytics, cookies, outside fonts or third-party scripts.
-  - The waitlist form (Stage B) is built below inside a <template>, which browsers never show.
-    Turn it on ONLY after the Termly privacy policy and terms are published and linked, and
-    Lincoln has said the form can go live. It has no destination yet, so it cannot send anything.
+  - No waitlist (decision 21 Nov 2026: follow the App Accelerator plan, launch on the App Store
+    and send people straight there). Do not collect emails.
 -->
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -28,7 +27,6 @@
       <span class="logo-placeholder" role="img" aria-label="Placeholder for the Groovework icon. Final logo to come.">Logo</span>
       <span class="wordmark">Groovework</span>
     </a>
-    <a class="btn" href="#waitlist">Join the waitlist</a>
   </div>
 </header>
 
@@ -40,7 +38,13 @@
       <div>
         <h1 id="hero-title">Know when you'll be done, before you start</h1>
         <p class="lead">Groovework remembers how long your jobs really take and shows you a finish time you can trust.</p>
-        <a class="btn btn-lg" href="#waitlist">Join the waitlist</a>
+        <!-- APP STORE SPOT: hidden until Groovework is live on the App Store.
+             To turn on: put the real App Store link in href, swap the placeholder text for
+             Apple's official "Download on the App Store" badge (used unaltered, per Apple's
+             rules) and remove the "hidden" attribute. -->
+        <p class="app-store-spot" hidden>
+          <a href="" aria-label="Download Groovework on the App Store">[PLACEHOLDER: App Store badge and link]</a>
+        </p>
         <!-- TO CONFIRM (handover item 2): optional line. Delete this paragraph to remove it. -->
         <p class="hero-note">A personal app for the jobs you do yourself. Coming to the App Store.</p>
       </div>
@@ -133,43 +137,7 @@
   </section>
   -->
 
-  <!-- 7. Waitlist, Stage A: the note only. The form is switched off. -->
-  <section id="waitlist" aria-labelledby="waitlist-title">
-    <div class="wrap narrow">
-      <div class="waitlist-box">
-        <h2 id="waitlist-title">The waitlist will open soon</h2>
-        <p>We're putting the finishing touches on Groovework. The sign-up form will open once our privacy policy is published. If you want to reach us in the meantime, email <a href="mailto:lincoln@groovework.com.au">lincoln@groovework.com.au</a>.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- STAGE B waitlist form: SWITCHED OFF. A <template> is never shown or submitted by the
-       browser. To turn on later: Termly pages live and linked, Lincoln's go-ahead, a chosen
-       form backend (none chosen; no third-party tool may be added without approval), then
-       swap this into the section above. First name is TO CONFIRM (item 5).
-       After a successful sign-up, send people to thanks/ (built, not linked). -->
-  <template id="waitlist-stage-b">
-    <div class="waitlist-box">
-      <h2 id="waitlist-title-b">Be the first to know when Groovework is ready.</h2>
-      <p>Join the waitlist and we'll email you when you can try it.</p>
-      <form novalidate>
-        <p>
-          <label for="wl-email">Email</label>
-          <input id="wl-email" name="email" type="email" autocomplete="email" required aria-describedby="wl-error">
-          <span id="wl-error" class="small" hidden>Please enter a valid email address.</span>
-        </p>
-        <!-- TO CONFIRM: keep or remove the first name field. -->
-        <p>
-          <label for="wl-first">First name (optional)</label>
-          <input id="wl-first" name="first_name" type="text" autocomplete="given-name">
-        </p>
-        <button class="btn btn-lg" type="submit">Join the waitlist</button>
-        <p class="small">By joining, you agree we can email you about Groovework. Read our <a href="privacy/">Privacy Policy</a>. You can unsubscribe at any time.</p>
-      </form>
-    </div>
-  </template>
-
-  <!-- 8. FAQ -->
+  <!-- 7. FAQ -->
   <section id="faq" aria-labelledby="faq-title">
     <div class="wrap narrow">
       <h2 id="faq-title">Common questions</h2>
@@ -188,7 +156,7 @@
         </details>
         <details>
           <summary>When can I use it?</summary>
-          <p>We're building the first version now. Join the waitlist and we'll email you when it's ready.</p>
+          <p>We're building the first version now. It will be on the App Store when it's ready.</p>
         </details>
         <details>
           <summary>Is there a free trial?</summary>
@@ -215,11 +183,11 @@
     </div>
   </section>
 
-  <!-- 9. Contact (same details as contact/) -->
+  <!-- 8. Contact (same details as contact/) -->
   <section id="contact" aria-labelledby="contact-title">
     <div class="wrap narrow">
       <h2 id="contact-title">Contact</h2>
-      <p>For questions about Groovework, the waitlist or your data, you can reach us here.</p>
+      <p>For questions about Groovework or your data, you can reach us here.</p>
       <ul class="contact-list">
         <li><span class="label">Email</span><a href="mailto:lincoln@groovework.com.au">lincoln@groovework.com.au</a></li>
         <li><span class="label">Post</span><span>LG Software House Pty Ltd, PO Box 424, Nuriootpa SA 5355, Australia</span></li>
@@ -230,7 +198,7 @@
 
 </main>
 
-<!-- 10. Footer -->
+<!-- 9. Footer -->
 <footer class="site-footer">
   <div class="wrap">
     <p class="foot-name">Groovework</p>
