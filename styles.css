@@ -86,13 +86,9 @@ p { margin: 0 0 1em; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); min-width: 0; }
 
-/* PLACEHOLDER: the final icon comes from 99designs contest 1362837. This dashed box stands in. */
-.logo-placeholder {
-  flex: 0 0 auto; width: 34px; height: 34px; border-radius: 9px;
-  border: 2px dashed var(--sub);
-  display: inline-flex; align-items: center; justify-content: center;
-  font-size: 9px; font-weight: 700; line-height: 1; color: var(--sub); text-transform: uppercase;
-}
+/* The final logo from 99designs contest 1362837 (index.html header). The file is already cropped to the artwork. */
+.logo { display: block; height: 30px; width: auto; }
+@media (max-width: 360px) { .logo { height: 26px; } }
 .wordmark {
   font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em;
   color: var(--green);
@@ -130,24 +126,25 @@ section + section { border-top: 1px solid var(--line); }
 @media (min-width: 860px) {
   .hero { padding-top: 72px; padding-bottom: 72px; }
   .hero-grid { grid-template-columns: 1.2fr 0.8fr; }
-  .phone-placeholder { width: 280px; border-radius: 42px; }
+  .phone { width: 290px; padding: 11px; border-radius: 50px; }
+  .phone-screen { border-radius: 40px; }
+  .phone-screen::before { top: 11px; height: 24px; }
 }
 
-/* PLACEHOLDER: iPhone mock-up of the run sheet, with a finish time visible. */
-.phone-placeholder {
-  justify-self: center;
-  width: min(200px, 56vw); aspect-ratio: 9 / 19.5;
-  border-radius: 34px; border: 3px dashed var(--sub);
-  background: var(--card);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
-  padding: 28px; text-align: center; color: var(--sub);
+/* iPhone mock-up of the run sheet. The frame is the brand navy. The demo screenshots have no
+   status bar, so the screen starts with a strip in the app's background colour under the camera cut-out. */
+.phone {
+  margin: 0; justify-self: center;
+  width: min(230px, 62vw); padding: 9px; border-radius: 42px;
+  background: #041737;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08), 0 18px 40px rgba(4,23,55,0.22);
 }
-.phone-placeholder .ph-tag {
-  font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
-  padding: 4px 10px; border-radius: 999px; border: 1.5px solid var(--sub);
+.phone-screen { position: relative; overflow: hidden; border-radius: 33px; background: #f6f6f3; padding-top: 12%; }
+.phone-screen::before {
+  content: ""; position: absolute; top: 9px; left: 50%; width: 30%; height: 20px;
+  transform: translateX(-50%); border-radius: 12px; background: #000;
 }
-.phone-placeholder .ph-text { font-size: 0.95rem; line-height: 1.4; margin: 0; }
-.phone-placeholder .ph-line { width: 70%; height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--green), var(--blue)); opacity: 0.85; }
+.phone-screen img { display: block; width: 100%; height: auto; }
 
 /* Pain */
 .cards { list-style: none; padding: 0; margin: 28px 0; display: grid; gap: 14px; counter-reset: pain; }

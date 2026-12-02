@@ -8,8 +8,10 @@
 
 <meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)">
-<!-- PLACEHOLDER favicon: a plain green-to-blue dot until the final logo is chosen. -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop offset='0' stop-color='%231a7f37'/%3E%3Cstop offset='1' stop-color='%232463d6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='14' fill='url(%23g)'/%3E%3C/svg%3E">
+<!-- Icons made from the G symbol (99designs files, 2 Dec 2026). favicon.svg turns its navy part white on dark browser tabs. -->
+<link rel="icon" href="../favicon.ico" sizes="32x32 48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -18,7 +20,11 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="../" aria-label="Groovework home">
-      <span class="wordmark">Groovework</span>
+      <!-- The main logo (G symbol and name): navy lettering on light pages, white lettering in dark mode. -->
+      <picture>
+        <source srcset="../assets/logo-dark.svg" media="(prefers-color-scheme: dark)">
+        <img class="logo" src="../assets/logo-light.svg" alt="Groovework" width="186" height="30">
+      </picture>
     </a>
   </div>
 </header>
