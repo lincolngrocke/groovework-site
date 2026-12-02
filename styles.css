@@ -139,10 +139,17 @@ section + section { border-top: 1px solid var(--line); }
   background: #041737;
   box-shadow: 0 2px 4px rgba(0,0,0,0.08), 0 18px 40px rgba(4,23,55,0.22);
 }
-.phone-screen { position: relative; overflow: hidden; border-radius: 33px; background: #f6f6f3; padding-top: 12%; }
+.phone-screen { position: relative; overflow: hidden; border-radius: 33px; background: #f6f6f3; padding-top: 12%; padding-bottom: 9%; }
 .phone-screen::before {
   content: ""; position: absolute; top: 9px; left: 50%; width: 30%; height: 20px;
   transform: translateX(-50%); border-radius: 12px; background: #000;
+}
+/* A real iPhone keeps about 34 points clear at the bottom for the home indicator. The demo
+   screenshot has no such strip, so the bottom padding adds it and the line below draws the
+   indicator, keeping the action bar clear of the rounded corners. */
+.phone-screen::after {
+  content: ""; position: absolute; bottom: 7px; left: 50%; width: 36%; height: 4px;
+  transform: translateX(-50%); border-radius: 3px; background: #1d1d1f;
 }
 .phone-screen img { display: block; width: 100%; height: auto; }
 
