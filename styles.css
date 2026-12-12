@@ -216,8 +216,17 @@ section + section { border-top: 1px solid var(--line); }
 .site-footer .foot-name { font-weight: 700; color: var(--text); }
 .site-footer nav ul { list-style: none; padding: 0; margin: 16px 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .site-footer nav a { display: inline-block; padding: 6px 0; }
-.soon { font-size: 0.85em; color: var(--sub); }
 
 /* Simple inner pages (contact, privacy, terms) */
 .page { padding: 48px 0 64px; min-height: 50vh; }
 .page h1 { font-size: clamp(1.9rem, 6vw, 2.6rem); }
+
+/* Long legal text (privacy, terms): smaller headings with clear gaps, and a table that fits a phone */
+.legal h2 { font-size: 1.35rem; margin-top: 1.9em; }
+.legal h3 { margin-top: 1.5em; }
+.legal ul, .legal ol { margin: 0 0 1em; padding-left: 1.4em; }
+.legal li { margin-bottom: 0.45em; }
+.legal a { overflow-wrap: anywhere; }
+.legal table { width: 100%; border-collapse: collapse; margin: 0 0 1.2em; font-size: 0.95rem; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.legal th:first-child, .legal td:first-child { width: 36%; }
